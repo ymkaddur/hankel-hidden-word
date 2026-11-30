@@ -1,0 +1,59 @@
+{
+  "scope": "Exact finite causal minimax interfaces as nondominated worst-cost vectors indexed by public sufficient exits; associative max-plus composition with independent suffix policy per exit; independent full policy-profile enumeration and Bellman. No hidden exits, stochastic expectation or physical speed claim.",
+  "cases": 220,
+  "comparisons": 11140,
+  "assoc": 557,
+  "generated": 4595,
+  "fullGenerated": 4104,
+  "maxFront": 7,
+  "strictReduction": 444,
+  "thresholdChecks": 6684,
+  "antichains": [
+    {
+      "pairs": 1,
+      "exits": 2,
+      "profiles": 2
+    },
+    {
+      "pairs": 2,
+      "exits": 4,
+      "profiles": 4
+    },
+    {
+      "pairs": 3,
+      "exits": 6,
+      "profiles": 8
+    },
+    {
+      "pairs": 4,
+      "exits": 8,
+      "profiles": 16
+    },
+    {
+      "pairs": 5,
+      "exits": 10,
+      "profiles": 32
+    },
+    {
+      "pairs": 6,
+      "exits": 12,
+      "profiles": 64
+    },
+    {
+      "pairs": 7,
+      "exits": 14,
+      "profiles": 128
+    },
+    {
+      "pairs": 8,
+      "exits": 16,
+      "profiles": 256
+    }
+  ],
+  "witness": {
+    "local": 10,
+    "joint": 4,
+    "optimistic": 0,
+    "robust": 3
+  }
+}

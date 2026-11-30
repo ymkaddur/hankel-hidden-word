@@ -1,0 +1,201 @@
+{
+  "scope": "Exact finite clipped tropical equivalence vs rational graded path-count lift, two-budget Pareto boundary composition, independent run enumeration and adversarial marginal/synchronization falsators. No unbounded tropical equivalence claim.",
+  "cases": 140,
+  "tropEqual": 104,
+  "countEqual": 80,
+  "strict": 24,
+  "states": 495,
+  "ranks": 330,
+  "wordChecks": 8820,
+  "witness": {
+    "M": {
+      "n": 2,
+      "e": [
+        [
+          [
+            {
+              "j": 1,
+              "w": 1
+            }
+          ],
+          []
+        ],
+        [
+          [
+            {
+              "j": 1,
+              "w": 0
+            }
+          ],
+          [
+            {
+              "j": 1,
+              "w": 0
+            }
+          ]
+        ]
+      ],
+      "init": [
+        0
+      ],
+      "end": [
+        1
+      ]
+    },
+    "N": {
+      "n": 2,
+      "e": [
+        [
+          [
+            {
+              "j": 1,
+              "w": 1
+            },
+            {
+              "j": 1,
+              "w": 1
+            }
+          ],
+          []
+        ],
+        [
+          [
+            {
+              "j": 1,
+              "w": 0
+            },
+            {
+              "j": 1,
+              "w": 0
+            }
+          ],
+          [
+            {
+              "j": 1,
+              "w": 0
+            },
+            {
+              "j": 1,
+              "w": 0
+            }
+          ]
+        ]
+      ],
+      "init": [
+        0
+      ],
+      "end": [
+        1
+      ]
+    },
+    "K": 1,
+    "min": {
+      "equal": true,
+      "witness": null,
+      "states": 4
+    },
+    "count": {
+      "equal": false,
+      "witness": "0",
+      "rank": 2,
+      "dimension": 8,
+      "steps": 1
+    }
+  },
+  "matrices": 500,
+  "joins": 4868,
+  "wrongIndependent": 796,
+  "wrongMarginal": 410,
+  "joinWitness": {
+    "L": [
+      [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      [
+        [],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ]
+    ],
+    "R": [
+      [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        []
+      ]
+    ],
+    "i": 1,
+    "k": 1,
+    "cap": [
+      5,
+      3
+    ],
+    "exact": []
+  },
+  "rounding": 1500
+}
