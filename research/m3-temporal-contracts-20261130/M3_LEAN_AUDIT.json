@@ -1,0 +1,45 @@
+{
+  "commit": "351330d2201d84e6733adb2f4cfd8861b97217b7",
+  "run": 46474745626,
+  "job": 142045768873,
+  "status": "success",
+  "firstRun": 46474439166,
+  "firstFailure": "Four new oracles and v5 matched; three declarations failed from omitted type annotations, unreduced lambda applications and Bool.not parsing. Corrected proofs only.",
+  "lean": 13,
+  "oracles": 4,
+  "reproducedPriorV5": true,
+  "toolchain": "4.33.1",
+  "module": "TemporalContracts.lean",
+  "declarations": [
+    "fault_add_monotone",
+    "viable_iff",
+    "advance_frontier",
+    "history_frontier",
+    "join_frontier",
+    "contextual_threshold_iff",
+    "contextual_equivalence_iff",
+    "clip_add",
+    "clip_both_add",
+    "clipped_associativity",
+    "clip_threshold",
+    "recovery_injective",
+    "blind_recovery_impossible"
+  ],
+  "axiomFree": [
+    "fault_add_monotone",
+    "viable_iff",
+    "advance_frontier",
+    "history_frontier",
+    "join_frontier"
+  ],
+  "allowed": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "customAxioms": false,
+  "scope": "Frontier update and arbitrary history closure, synchronized join, finite-profile contextual threshold/closure, clipped addition and recovery injectivity. Full DP optimization, antichain uniqueness incl unreachable exits, weighted-automata algorithm, distributed atomicity are written proof/finite controls, not entirely kernel formalized.",
+  "priorM1Consolidated": 99,
+  "newM3Declarations": 13,
+  "M1DraftPending": "6 proposed, kernel failed one; excluded from verified count; safety-state block prevented correction"
+}
